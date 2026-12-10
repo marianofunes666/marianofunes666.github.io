@@ -175,6 +175,62 @@
           "url": "https://www.diariojudicial.com/news-105020-quieren-un-reset-para-el-nombre-del-cpacf"
         }
       ]
+    },
+    {
+      "id": "2026-12-09-caducidad-instancia-laboral-ley27802",
+      "date": "2026-12-09",
+      "area": "Tribunales",
+      "title": "Un juzgado laboral aplicó la caducidad de instancia bajo el nuevo régimen de la Ley 27.802",
+      "summary": "El Juzgado Nacional del Trabajo N° 48 declaró la caducidad de instancia en una demanda por despido, al aplicar el nuevo artículo 46 del fuero, modificado por la Ley 27.802. Sostuvo que desde el 7 de marzo de 2026 el impulso procesal recae sobre las partes, no sobre el juzgado, y que el plazo de seis meses corre desde esa fecha, sin retroactividad.",
+      "why": "Marca cómo los jueces del fuero aplican el nuevo régimen de caducidad abreviada a causas en trámite, un dato clave para evaluar expedientes laborales antiguos.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105046-la-caducidad-de-instancia-laboral-llego-para-quedarse"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-catyrc-alcance-nacional-clase-consumidores",
+      "date": "2026-12-09",
+      "area": "Tribunales",
+      "title": "La Cámara CATyRC porteña restableció el alcance nacional de una demanda colectiva de consumidores",
+      "summary": "La Sala I de la Cámara en lo Contencioso Administrativo, Tributario y de Relaciones de Consumo de la Ciudad revocó una resolución que limitaba a residentes de CABA una demanda colectiva contra entidades financieras, y restableció un colectivo de alcance nacional. Sostuvo que la competencia territorial del tribunal no define necesariamente el alcance geográfico del grupo representado.",
+      "why": "Fija un criterio relevante para acciones de clase en materia de consumo: la sede del tribunal no limita por sí sola a quiénes alcanza la sentencia.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105047-de-ushuaia-a-la-quiaca"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-casacion-firma-pegada-recurso-valido",
+      "date": "2026-12-09",
+      "area": "Tribunales",
+      "title": "Casación habilitó por mayoría un recurso con firma escaneada y pegada, con una disidencia",
+      "summary": "La Sala II de la Cámara de Casación en lo Criminal y Correccional admitió, por mayoría, un recurso cuya firma había sido insertada como imagen recortada y pegada, por considerar que rechazarlo por esa forma era un rigorismo excesivo, y ordenó que la causa avance hacia el debate oral. El juez en disidencia propuso declararlo inadmisible, invocando el precedente de la Corte Suprema \"Perkin\" sobre firmas pegadas.",
+      "why": "Divide a la Casación sobre la validez formal de escritos con firma digitalizada, un punto a seguir al presentar recursos.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105053-la-firma-pegada-dividio-a-casacion"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-parana-cesantia-expolicia-declaraciones",
+      "date": "2026-12-09",
+      "area": "Tribunales",
+      "title": "La Cámara Contencioso Administrativa de Paraná confirmó la cesantía de un expolicía por declaraciones públicas",
+      "summary": "El tribunal entrerriano rechazó la demanda de un exoficial de la Policía de Entre Ríos y confirmó los decretos que dispusieron su cesantía por declaraciones públicas contra sus superiores. Sostuvo que el pase a retiro no extingue el vínculo con la fuerza ni la sujeción a la jerarquía, más allá de que parte de sus dichos refería a reclamos laborales de interés público.",
+      "why": "Confirma el alcance de la potestad disciplinaria sobre el personal policial retirado que mantiene vínculo con la fuerza.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105010-libertad-de-expresion-o-falta-de-respeto-al-mando"
+        }
+      ]
     }
   ]
 }
