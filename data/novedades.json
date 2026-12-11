@@ -231,6 +231,34 @@
           "url": "https://www.diariojudicial.com/news-105010-libertad-de-expresion-o-falta-de-respeto-al-mando"
         }
       ]
+    },
+    {
+      "id": "2026-12-10-magistratura-juramento-ocho-legisladores",
+      "date": "2026-12-10",
+      "area": "Consejo de la Magistratura",
+      "title": "La Corte Suprema tomó juramento a los últimos ocho legisladores del Consejo de la Magistratura",
+      "summary": "El 10 de diciembre, la Corte Suprema tomó juramento a cuatro senadores y cuatro diputados que restaban incorporar al Consejo de la Magistratura, en un acto realizado en el Palacio de Tribunales y presidido por Horacio Rosatti. Con esta incorporación, la representación legislativa del cuerpo queda formalmente completa, en un Consejo integrado por veinte miembros.",
+      "why": "Formaliza la integración plena del órgano que interviene en concursos, sanciones y remoción de jueces, lo que puede destrabar trámites pendientes.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105060-el-consejo-esta-completo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-boletin-oficial-designaciones-judiciales-diciembre",
+      "date": "2026-12-10",
+      "area": "Tribunales",
+      "title": "El Gobierno oficializó una nueva tanda de designaciones judiciales en el fuero federal",
+      "summary": "El Boletín Oficial publicó el 10 de diciembre los decretos de designación de 12 jueces, 11 fiscales y 5 defensores públicos, además de conjueces y 5 vocales de cámara. Las designaciones alcanzan juzgados y tribunales de la Capital Federal y de otras jurisdicciones, entre ellas Chaco, San Nicolás, Neuquén, Caleta Olivia, San Luis y Posadas.",
+      "why": "Actualiza la integración de juzgados y fiscalías donde pueden tramitar causas en curso, con incidencia directa en la práctica federal.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105058-renovacion-en-tribunales"
+        }
+      ]
     }
   ]
 }
