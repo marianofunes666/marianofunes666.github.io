@@ -259,6 +259,24 @@
           "url": "https://www.diariojudicial.com/news-105058-renovacion-en-tribunales"
         }
       ]
+    },
+    {
+      "id": "2026-12-10-csjn-aramouni-ganancias-jubilados-vulnerabilidad",
+      "date": "2026-12-10",
+      "area": "Corte Suprema",
+      "title": "La Corte precisó cuándo corresponde eximir de Ganancias a un jubilado por vulnerabilidad",
+      "summary": "En la causa Aramouni c/ AFIP, la Corte Suprema resolvió que el monto del haber jubilatorio, por sí solo, no alcanza para decidir si corresponde cobrar el impuesto a las Ganancias sobre una jubilación: también debe ponderarse la vulnerabilidad del titular por edad o enfermedad. El fallo, dictado por mayoría con disidencia del juez Rosenkrantz, ratifica y precisa la doctrina sentada en el precedente \"García\".",
+      "why": "Da un estándar más preciso para fundar reclamos de exención de Ganancias de jubilados vulnerables frente a AFIP.",
+      "sources": [
+        {
+          "name": "Palabras del Derecho",
+          "url": "https://www.palabrasdelderecho.com.ar/articulo/7153/La-Corte-Suprema-reafirmo-que-el-monto-del-haber-no-basta-para-determinar-si-es-constitucional-cobrar-Ganancias-sobre-una-jubilacion"
+        },
+        {
+          "name": "CSJN - Novedades (Acuerdo del 10/12/2026)",
+          "url": "https://www.csjn.gov.ar/novedades/detalle/16162"
+        }
+      ]
     }
   ]
 }
