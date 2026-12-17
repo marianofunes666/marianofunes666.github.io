@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "2026-12-16-diputados-sanciono-reforma-electoral-paso",
+      "date": "2026-12-16",
+      "area": "Reformas procesales",
+      "title": "Diputados sancionó la reforma electoral y suspendió las PASO para 2027",
+      "summary": "La Cámara de Diputados convirtió en ley, con 139 votos a favor, 113 en contra y 1 abstención, el proyecto de reforma electoral que ya tenía media sanción del Senado desde noviembre. La norma suspende las PASO para las elecciones nacionales de 2027, incorpora el régimen de Ficha Limpia para quienes tengan condena confirmada en segunda instancia por ciertos delitos dolosos, modifica la Boleta Única de Papel y cambia la forma de elegir a los representantes argentinos ante el Parlasur.",
+      "why": "Modifica el cronograma y las reglas de acceso a candidaturas para 2027: impacta en partidos, candidatos y en la práctica electoral.",
+      "sources": [
+        {
+          "name": "UNO Santa Fe",
+          "url": "https://www.unosantafe.com.ar/politica/diputados-aprobo-y-convirtio-ley-la-reforma-electoral-que-suspende-las-paso-2027-n10297982.html"
+        },
+        {
+          "name": "Ámbito Financiero",
+          "url": "https://ambito.com/politica/reforma-electoral-todos-los-cambios-que-regiran-2027-n6356700"
+        }
+      ]
+    },
+    {
       "id": "2026-11-24-csjn-acordada-37-26-sueldos",
       "date": "2026-11-24",
       "area": "Corte Suprema",
