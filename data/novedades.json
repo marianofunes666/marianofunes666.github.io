@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "2026-12-15-colproba-amparo-reforma-laboral-proceso-colectivo",
+      "date": "2026-12-15",
+      "area": "Tribunales",
+      "title": "La Justicia federal porteña radicó como proceso colectivo el amparo del COLPROBA contra la reforma laboral",
+      "summary": "El Juzgado Contencioso Administrativo Federal N° 11 dispuso que el amparo presentado por el Colegio de Abogados de la Provincia de Buenos Aires contra los artículos 10 y 56 de la Ley 27.802 tramite como proceso colectivo. El juez reconoció la legitimación activa de la entidad y acumuló la causa por conexidad con el expediente que ya tramita el CPACF sobre el mismo planteo, referido a honorarios y ejercicio profesional.",
+      "why": "Define el canal procesal por el que se discutirá la constitucionalidad de las reglas sobre honorarios y relación de dependencia incorporadas por la reforma laboral, con efectos para todos los abogados alcanzados.",
+      "sources": [
+        {
+          "name": "Palabras del Derecho",
+          "url": "https://www.palabrasdelderecho.com.ar/articulo/7166/Amparo-contra-la-reforma-laboral-la-Justicia-federal-portena-radico-como-proceso-colectivo-la-demanda-del-COLPROBA"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-diputados-sanciono-reforma-electoral-paso",
       "date": "2026-12-16",
       "area": "Reformas procesales",
