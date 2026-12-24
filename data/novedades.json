@@ -327,6 +327,52 @@
           "url": "https://www.palabrasdelderecho.com.ar/articulo/7170/El-Senado-aprobo-jueces-electorales-para-Corrientes-y-San-Juan"
         }
       ]
+    },
+    {
+      "id": "2026-12-23-csjn-creditos-uva-esfuerzo-compartido",
+      "date": "2026-12-23",
+      "area": "Corte Suprema",
+      "title": "La Corte Suprema dejó firmes fallos que readecuan cuotas de créditos hipotecarios UVA",
+      "summary": "En su último acuerdo del año, la Corte Suprema rechazó por falta de fundamentación suficiente alrededor de veinte recursos extraordinarios presentados por bancos. Con eso quedaron firmes sentencias de la Cámara Federal de Mendoza que, en créditos hipotecarios UVA tomados en 2017 y 2018, sustituyeron ese índice por el CVS del INDEC desde agosto de 2019, aplicando la doctrina del esfuerzo compartido entre banco y deudor.",
+      "why": "Consolida un criterio judicial favorable a la readecuación de cuotas UVA ante el desfasaje entre inflación y salarios, relevante para causas de consumo y ejecuciones hipotecarias en curso.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105171-hipotecados-con-alivio"
+        },
+        {
+          "name": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/la-corte-suprema-fallo-a-favor-de-bajar-las-cuotas-de-los-creditos-hipotecarios-uva-tomados-en-2017-nid22122026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-magistratura-balance-plurianual-2022-2026",
+      "date": "2026-12-23",
+      "area": "Consejo de la Magistratura",
+      "title": "El Consejo de la Magistratura difundió su balance de gestión 2022-2026",
+      "summary": "El Consejo de la Magistratura presentó un balance plurianual de la gestión que concluye, con 1.443 resoluciones en 53 reuniones de plenario. Informó 70 concursos públicos abiertos, 301 ternas elevadas y 183 aprobadas para el Poder Ejecutivo, además de la ampliación del sistema acusatorio federal a 12 distritos y 41 subsedes de garantías, con nuevas jurisdicciones previstas para el primer cuatrimestre de 2027.",
+      "why": "Da un panorama cuantitativo del ritmo de cobertura de vacantes judiciales y de la implementación del sistema acusatorio, insumo útil para calcular tiempos de concursos y fueros con sistema acusatorio ya activo.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105172-el-consejo-rindio-cuentas"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-scba-proyecto-mapa-judicial-bonaerense",
+      "date": "2026-12-22",
+      "area": "Tribunales",
+      "title": "La Suprema Corte bonaerense presentó un proyecto de reforma del mapa judicial",
+      "summary": "La Suprema Corte de Justicia de Buenos Aires, junto con la Procuración General y los colegios profesionales, elevó un proyecto de dictamen a la Comisión Permanente del Mapa Judicial que propone crear al menos 119 organismos nuevos en los fueros penal, de familia, laboral y contencioso administrativo, entre otros cambios normativos. Las instituciones firmantes se opusieron a la supresión por anexión de los departamentos judiciales de Necochea y Pergamino.",
+      "why": "De avanzar, redefiniría competencias y la creación de juzgados en varios departamentos judiciales bonaerenses, con impacto directo en la organización de causas civiles, laborales y de familia en la provincia.",
+      "sources": [
+        {
+          "name": "Diario Judicial",
+          "url": "https://www.diariojudicial.com/news-105164-la-scba-armo-su-mapa"
+        }
+      ]
     }
   ]
 }
